@@ -860,3 +860,125 @@ main form button:focus {
     opacity: 0.92;
     transform: translateY(-2px);
 }
+body:has(main form) main > section:nth-of-type(3) {
+    background-color: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    padding: 2rem 1.75rem;
+    margin: 0;
+    width: 100%;
+    max-width: none;
+    text-align: left;
+}
+
+body:has(main form) main > section:nth-of-type(3) h2 {
+    margin-bottom: 1.25rem;
+}
+
+body:has(main form) main > section:nth-of-type(3) > div {
+    margin-bottom: 1.25rem;
+}
+
+body:has(main form) main > section:nth-of-type(3) > div:last-child {
+    margin-bottom: 0;
+}
+
+body:has(main form) main > section:nth-of-type(3) h3 {
+    margin-bottom: 0.25rem;
+    color: var(--text-main);
+}
+
+body:has(main form) main > section:nth-of-type(3) p {
+    margin: 0 0 0.2rem;
+    color: var(--text-muted);
+    font-size: 0.9375rem;
+}
+
+body:has(main form) main > section:nth-of-type(3) a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+body:has(main form) main > section:nth-of-type(3) a:hover,
+body:has(main form) main > section:nth-of-type(3) a:focus {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+body:has(main form) main > section:nth-of-type(3) ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: var(--text-muted);
+    font-size: 0.9375rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+body:has(main form) main > aside {
+    background: linear-gradient(135deg, #a855f7, var(--primary-dark));
+    color: #ffffff;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    padding: 2rem 1.75rem;
+    text-align: left;
+}
+
+body:has(main form) main > aside h2 {
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+body:has(main form) main > aside p {
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0 0 1rem;
+    font-size: 0.9375rem;
+}
+
+body:has(main form) main > aside p:last-child {
+    margin-bottom: 0;
+}
+
+body:has(main form) main > aside a {
+    display: inline-block;
+    padding: 0.65rem 1.35rem;
+    border-radius: var(--radius-pill);
+    background-color: #ffffff;
+    color: var(--primary-dark);
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform var(--transition-fast);
+}
+
+body:has(main form) main > aside a:hover,
+body:has(main form) main > aside a:focus {
+    transform: translateY(-2px);
+}
+
+@media (min-width: 768px) {
+    body:has(main form) main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body:has(main form) main > section:first-of-type {
+        grid-column: 1 / -1;
+    }
+
+    body:has(main form) main > section:nth-of-type(2) {
+        grid-column: 1 / 2;
+        grid-row: 2 / 4;
+    }
+
+    body:has(main form) main > section:nth-of-type(3) {
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+    }
+
+    body:has(main form) main > aside {
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+    }
+}
